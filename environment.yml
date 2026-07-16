@@ -1,0 +1,21 @@
+name: forest-vegetation-dynamics
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - geopandas
+  - rasterio
+  - boto3
+  - rioxarray
+  - xarray
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - shapely
+  - pyproj
+  - pystac-client
+  - planetary-computer
+  - jupyterlab
+  - pytest
+  - pip
