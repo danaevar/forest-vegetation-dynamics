@@ -176,6 +176,7 @@ Run the numbered scripts in `scripts/` from `01` through `06` in order.
 
 The workflow records Sentinel-2 search metadata and scene information so that the imagery selection can be reviewed and reproduced.
 
+
 ## 📄 License & Citation
 
 This project is released under the MIT License. Citation information is provided in [`CITATION.cff`](CITATION.cff).
