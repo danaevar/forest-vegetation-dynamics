@@ -70,17 +70,14 @@ In the **5 km surrounding buffer ring**, mean NDVI increased from **0.4986 in 20
 | Söderåsen National Park | 0.5605 | 0.5896 | +0.0291 |
 | 5 km buffer ring | 0.4986 | 0.5086 | +0.0099 |
 
-#### 2019
 
 ![Summer NDVI 2019](outputs/maps/summer_ndvi_2019_map.png)
 
-#### 2025
 
 ![Summer NDVI 2025](outputs/maps/summer_ndvi_2025_map.png)
 
 The National Park had higher mean summer NDVI than the surrounding landscape in both years. It also showed a larger increase between 2019 and 2025: **+0.0291 compared with +0.0099 in the buffer ring**.
 
-Do not interpret the causes of this difference yet. A separate interpretation and limitations section will be added later.
 
 ### Spatial NDVI Change: 2025 − 2019
 
